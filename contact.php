@@ -33,36 +33,36 @@ $url = $saleId === '' ? '' : 'http://192.168.110.15/sales/' . rawurlencode($sale
             </div>
 <style>
     .visa-notice {
-    background: #FFF8E8;
-    border: 1px solid #F3D38A;
-    border-left: 4px solid #D99A24;
-    border-radius: 6px;
-    padding: 14px 16px;
-    margin-top: 18px;
-    text-align: left;
-}
+        background: #FFF8E8;
+        border: 1px solid #F3D38A;
+        border-left: 4px solid #D99A24;
+        border-radius: 6px;
+        padding: 14px 16px;
+        margin-top: 18px;
+        text-align: left;
+    }
 
-.visa-notice-title {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    color: #8A5A12;
-    font-size: 13px;
-    font-weight: 700;
-    text-transform: uppercase;
-    margin-bottom: 7px;
-}
+    .visa-notice-title {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: #8A5A12;
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        margin-bottom: 7px;
+    }
 
-.notice-icon {
-    font-size: 18px;
-}
+    .notice-icon {
+        font-size: 18px;
+    }
 
-.visa-notice p {
-    color: #684C20;
-    font-size: 13px;
-    line-height: 1.6;
-    margin: 0;
-}
+    .visa-notice p {
+        color: #684C20;
+        font-size: 13px;
+        line-height: 1.6;
+        margin: 0;
+    }
 </style>
             <div class="form-wrap reveal">
                 <form id="candidate-form"
@@ -191,19 +191,19 @@ $url = $saleId === '' ? '' : 'http://192.168.110.15/sales/' . rawurlencode($sale
                                 name="specialism"
                                 required>
                                 <option value>Select Specialism</option>
-                                <option value="Care / Support Worker">Care / Support Worker</option>
-                                <option value="Chef">Chef</option>
-                                <option value="Chef Hotel">Chef Hotel</option>
-                                <option value="Head Chef">Head Chef</option>
+                                <!-- <option value="Chef">Chef</option>
+                                <option value="Chef Hotel">Chef Hotel</option> -->
+                                <!-- <option value="Head Chef">Head Chef</option> -->
                                 <option value="Nurse">Nurse</option>
-                                <option value="Nursery">Nursery</option>
-                                <option value="Registered Manager">Registered Manager</option>
+                                <!-- <option value="Nursery">Nursery</option> -->
                                 <option value="RGN">RGN</option>
                                 <option value="RMN">RMN</option>
                                 <option value="RNLD">RNLD</option>
-                                <option value="Solicitor">Solicitor</option>
-                                <option value="Senior Chef">Senior Chef</option>
-                                <option value="Sous Chef">Sous Chef</option>
+                                <option value="Registered Manager">Registered Manager</option>
+                                <option value="Care / Support Worker">Care / Support Worker</option>
+                                <!-- <option value="Solicitor">Solicitor</option> -->
+                                <!-- <option value="Senior Chef">Senior Chef</option> -->
+                                <!-- <option value="Sous Chef">Sous Chef</option> -->
 
                             </select>
                         </div>

@@ -354,19 +354,19 @@ if (!$kpIsContactPage):
                     <label for="lead-role">Profession / role *</label>
                     <select id="lead-role" name="specialism" required>
                         <option value="">Select your role</option>
-                        <option value="Care / Support Worker">Care / Support Worker</option>
-                        <option value="Chef">Chef</option>
-                        <option value="Chef Hotel">Chef Hotel</option>
-                        <option value="Head Chef">Head Chef</option>
+                        <!-- <option value="Chef">Chef</option> -->
+                        <!-- <option value="Chef Hotel">Chef Hotel</option> -->
+                        <!-- <option value="Head Chef">Head Chef</option> -->
                         <option value="Nurse">Nurse</option>
-                        <option value="Nursery">Nursery</option>
-                        <option value="Registered Manager">Registered Manager</option>
+                        <!-- <option value="Nursery">Nursery</option> -->
                         <option value="RGN">RGN</option>
                         <option value="RMN">RMN</option>
                         <option value="RNLD">RNLD</option>
-                        <option value="Solicitor">Solicitor</option>
-                        <option value="Senior Chef">Senior Chef</option>
-                        <option value="Sous Chef">Sous Chef</option>
+                        <option value="Registered Manager">Registered Manager</option>
+                        <option value="Care / Support Worker">Care / Support Worker</option>
+                        <!-- <option value="Solicitor">Solicitor</option> -->
+                        <!-- <option value="Senior Chef">Senior Chef</option> -->
+                        <!-- <option value="Sous Chef">Sous Chef</option> -->
                     </select>
 
                     <?php if ($kpCaptchaConfig['site_key'] !== ''): ?>
